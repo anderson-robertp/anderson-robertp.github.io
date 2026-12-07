@@ -1,15 +1,15 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Robert Anderson's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Robert Anderson
+IT Professional, Data Scientist, Analyst, BYUI graduate.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="anderon-rp@hotmail.com">anderon-rp@hotmail.com</a>
+| <a href="https://www.linkedin.com/in/robert-anderson-68370440">My LinkedIn page</a>
 <!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+| <a href="https://https://anderson-robertp.github.io/resume.html">Download PDF</a>
 </div>
 
 
